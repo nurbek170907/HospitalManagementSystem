@@ -1,0 +1,20 @@
+digraph HospitalManagementSystem {
+ graph [rankdir=TB,bgcolor="white",splines=ortho,nodesep=0.45,ranksep=0.65,label="Hospital Management System - UML Class Diagram",labelloc=t,fontsize=20];
+ node [shape=record,fontname="Arial",fontsize=10,style="rounded"];
+ Person [label="{Person|# id : int\l- name : String\l- age : int\l- idGenerator : int static\l|+ Person()\l+ Person(name, age)\l+ getId() : int\l+ getName() : String\l+ getAge() : int\l+ setName(name) : void\l+ setAge(age) : void\l+ displayInfo() : void\l+ toString() : String\l}"];
+ Patient [label="{Patient|- diagnosis : String\l- outstandingBalance : double\l|+ addCharge(amount) : boolean\l+ payBill(amount) : boolean\l+ displayInfo() : void\l+ toString() : String\l}"];
+ Doctor [label="{Doctor|- specialization : String\l- salary : double\l|+ setSpecialization(value) : void\l+ displayInfo() : void\l+ toString() : String\l}"];
+ Billable [label="{Billable interface||+ addCharge(amount) : boolean\l+ payBill(amount) : boolean\l}"];
+ Department [label="{Department|- name : String\l- doctors : Doctor[]\l- doctorCount : int\l|+ getDoctors() : Doctor[]\l+ displayInfo() : void\l}"];
+ Appointment [label="{Appointment|- patient : Patient\l- doctor : Doctor\l- details : AppointmentDetails\l|+ Appointment(patient, doctor, date, time, room)\l+ displayInfo() : void\l}"];
+ AppointmentDetails [label="{AppointmentDetails|- date : String\l- time : String\l- room : String\l|+ AppointmentDetails(date, time, room)\l}"];
+ Main [label="{Main||+ main(args) : void\l}"];
+ Patient -> Person [arrowhead=empty,label="extends"];
+ Doctor -> Person [arrowhead=empty,label="extends"];
+ Patient -> Billable [style=dashed,arrowhead=empty,label="implements"];
+ Department -> Doctor [arrowhead=odiamond,label="aggregation 0..*"];
+ Appointment -> Patient [arrowhead=vee,label="1"];
+ Appointment -> Doctor [arrowhead=vee,label="1"];
+ Appointment -> AppointmentDetails [arrowhead=diamond,label="composition 1"];
+ Main -> Patient [style=dashed,arrowhead=vee]; Main -> Doctor [style=dashed,arrowhead=vee]; Main -> Department [style=dashed,arrowhead=vee]; Main -> Appointment [style=dashed,arrowhead=vee];
+}

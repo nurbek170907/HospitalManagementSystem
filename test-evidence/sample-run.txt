@@ -1,0 +1,131 @@
+=== Hospital Management System ===
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose an option: Patient{id=1, name='Amina Sadyk', age=28, diagnosis='Flu', balance=5000.00}
+Patient{id=2, name='Unknown', age=0, diagnosis='Not assigned', balance=0.00}
+Patient{id=3, name='Dias Omar', age=41, diagnosis='Back pain', balance=1200.00}
+
+=== Hospital Management System ===
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose an option: Doctor{id=4, name='Aigerim Nurlan', age=38, specialization='Cardiology', salary=650000.00}
+Doctor{id=5, name='Murat Bek', age=45, specialization='Neurology', salary=720000.00}
+Doctor{id=6, name='Dana Ali', age=33, specialization='Pediatrics', salary=590000.00}
+
+=== Hospital Management System ===
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose an option: Department: General Medicine
+  Doctor{id=4, name='Aigerim Nurlan', age=38, specialization='Cardiology', salary=650000.00}
+  Doctor{id=6, name='Dana Ali', age=33, specialization='Pediatrics', salary=590000.00}
+Department: Neurology
+  Doctor{id=5, name='Murat Bek', age=45, specialization='Neurology', salary=720000.00}
+
+=== Hospital Management System ===
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose an option: Appointment: Amina Sadyk with Dr. Aigerim Nurlan (Cardiology); date=2026-12-26, time=10:00, room=Room 101
+Appointment: Unknown with Dr. Murat Bek (Neurology); date=2026-12-26, time=11:30, room=Room 204
+Appointment: Dias Omar with Dr. Dana Ali (Pediatrics); date=2026-12-27, time=09:00, room=Room 105
+
+=== Hospital Management System ===
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose an option: Enter patient ID: Enter amount: Operation successful. New balance: 7000.0
+
+=== Hospital Management System ===
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose an option: Enter patient ID: Enter amount: Operation successful. New balance: 4000.0
+
+=== Hospital Management System ===
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose an option: Enter doctor ID: Doctor not found.
+
+=== Hospital Management System ===
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose an option: Invalid input. Enter a number.
+=== Hospital Management System ===
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose an option: Appointment: Amina Sadyk with Dr. Aigerim Nurlan (Cardiology); date=2026-12-26, time=10:00, room=Room 101
+Appointment: Unknown with Dr. Murat Bek (Neurology); date=2026-12-26, time=11:30, room=Room 204
+Appointment: Dias Omar with Dr. Dana Ali (Pediatrics); date=2026-12-27, time=09:00, room=Room 105
+
+=== Hospital Management System ===
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose an option: Goodbye.
+
